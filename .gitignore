@@ -1,0 +1,13 @@
+venv/
+**pycache**/
+*.pyc
+
+.env
+
+scan_history.db
+
+.vscode/
+
+.idea/
+
+*.log

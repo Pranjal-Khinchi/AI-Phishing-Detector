@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Phishing Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="nav-logo">
+            🛡 AI Phishing Detector
+        </div>
+        <div class="nav-links">
+
+            <a href="index.html">
+                🏠 Scanner
+            </a>
+
+            <a href="history.html">
+                📊 History
+            </a>
+        </div>
+    </nav>    
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>🛡 AI Phishing Detector</h1>
+
+            <p>
+                Advanced AI-Powered URL Security Analysis
+            </p>
+
+        </div>
+
+        <div class="scanner-card">
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Enter URL to scan..."
+            >
+
+            <button onclick="scanURL()">
+                Scan Website
+            </button>
+
+        </div>
+
+        <div id="result"></div>
+
+        <div class="features-section">
+
+            <div class="feature-card">
+                <h3>🔒 SSL Validation</h3>
+                <p>
+                    Verify website certificates and trusted issuers.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📅 Domain Age</h3>
+                <p>
+                    Detect newly registered suspicious domains.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🤖 AI Analysis</h3>
+                <p>
+                    Gemini AI explains why a URL is safe or risky.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚠ Risk Assessment</h3>
+                <p>
+                    Calculate phishing risk using multiple indicators.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

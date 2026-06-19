@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scan History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="particles">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+<nav class="navbar">
+    <div class="nav-logo">
+        🛡 AI Phishing Detector
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">🏠 Scanner</a>
+        <a href="history.html">📊 History</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>📊 Scan History</h1>
+
+    <button onclick="clearHistory()">
+        Clear History
+    </button>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+        <h2 id="totalScans">0</h2>
+        <p>Total Scans</p>
+        </div>
+
+        <div class="stat-card">
+        <h2 id="safeSites">0</h2>
+        <p>Legitimate</p>
+        </div>
+
+        <div class="stat-card">
+        <h2 id="phishingSites">0</h2>
+        <p>Phishing</p>
+        </div>
+
+        <div class="stat-card">
+        <h2 id="avgConfidence">0%</h2>
+        <p>Avg Confidence</p>
+        </div>
+
+        <div class="stat-card">
+        <h2 id="highRisk">0</h2>
+        <p>High Risk</p>
+        </div>
+
+    </div>
+    <div class="charts-container">
+
+        <div class="chart-card">
+            <canvas id="predictionChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <canvas id="riskChart"></canvas>
+        </div>
+
+    </div>
+
+
+    <div id="historyContainer"></div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="history.js"></script>
+
+</body>
+</html>
