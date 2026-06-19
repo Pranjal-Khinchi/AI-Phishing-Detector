@@ -10,7 +10,7 @@ async function scanURL() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:8000/scan",
+            "https://ai-phishing-detector-yrjz.onrender.com/scan",
             {
                 method: "POST",
                 headers: {
